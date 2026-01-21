@@ -8,4 +8,6 @@ REST API для чатов и сообщений.
 ## Запуск
 
 ```bash
+    git clone https://github.com/<username>/<repo>.git
+    cd <repo>
     docker compose up --build
